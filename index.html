@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata - Ashish Meel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="avatar">AM</div>
+      <div class="header-info">
+        <h1 id="person-name">Ashish Meel</h1>
+        <p class="subtitle">Personal Biodata</p>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" type="button">Dark Mode</button>
+        <button id="print-btn" type="button">Print Biodata</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Personal Details</h2>
+        <div class="details-grid">
+          <div class="detail-item">
+            <span class="label">Full Name</span>
+            <span class="value">Ashish Meel</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Date of Birth</span>
+            <span class="value" id="dob" data-dob="2003-02-02">02 February 2003</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Age</span>
+            <span class="value" id="age">Calculating...</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Nationality</span>
+            <span class="value">Indian</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Languages Known</span>
+            <span class="value">Hindi, English</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Email</span>
+            <span class="value">ashish.meel@example.com</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Educational Qualifications</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <h3>Bachelor's Degree (Update Degree Name)</h3>
+              <span class="badge">2021 – 2024</span>
+            </div>
+            <p class="institution">University / College Name</p>
+            <p class="score">Percentage / CGPA: 8.2 CGPA</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <h3>Senior Secondary (12th)</h3>
+              <span class="badge">2020 – 2021</span>
+            </div>
+            <p class="institution">School Name, Board (RBSE / CBSE)</p>
+            <p class="score">Percentage: 85%</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <h3>Secondary (10th)</h3>
+              <span class="badge">2018 – 2019</span>
+            </div>
+            <p class="institution">School Name, Board (RBSE / CBSE)</p>
+            <p class="score">Percentage: 88%</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Skills & Interests</h2>
+        <div class="tags">
+          <span class="tag">Communication</span>
+          <span class="tag">Computer Fundamentals</span>
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Teamwork</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Declaration: I hereby declare that the above information is true to the best of my knowledge.</p>
+      <p class="signature">— Ashish Meel</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
